@@ -82,7 +82,7 @@ where the first item is the reconstruction error, and the other is regularizatio
  \end{split}
 \end{equation}
 The reconstructed HR image $\boldsymbol{H}$ can be obtained by optimizing the objective function. Taking into account \ref{eq3} is a nonconvex optimization problem, we can obtains the local optimal solution by iteration.
-\subsection{ME Recognition}
+### ME Recognition
 The micro-expression recognition is mainly embodied in two parts. As shown in Fig.\ref{fig1}, feature extraction and classification are the most important components. In the previous ME analysis \cite{pfister2011recognising,wang2014micro,wang2014lbp,wang2015efficient,huang2016spontaneous,huang2015facial,xiaohua2017discriminative,li2017towards,he2017multi}, the researchers showed the advantages of LBP-TOP and its variants as feature descriptors, in which we continue to use the wisdom of predecessors.
 
 We first divided the whole picture into blocks(e.g., $ 5\times5 $, $ 8\times8 $), calculated the standardized LBP histogram of each block, and then cascaded all the histograms to obtain the LBP feature vector of the picture. Considering the time dimension in one clip of ME, calculating the LBP feature vector from three different orthogonal planes (XY, XT, and YT planes), and connecting the three vector histograms to form the final LBP-TOP feature description of the clip \cite{zhao2007dynamic}. As shown in Fig.\ref{fig4}.
